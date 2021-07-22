@@ -15,7 +15,7 @@ How to construct a Least Squares Single (LSS) or Least Squares All (LSA) model f
 
 1.2 LSS updated version. In order to better explain the variance of the neuroimaging data, we can optimize the model by dividing the second EV into more fine-grained EVs, for example, we can create three EVs for three distinct categories instead of one EV (2nd EV in the above example): one for face (all other faces, except the target face trial), another EV for all objects and a third EV included all scene trials, which definitely could explain much more variance . 
 
-2. LSA model. For LSS, we need create one model for each trial, this might be time and space consuming to run. So, if you take a slow-event design, there is one easy way to go, you can create one EV for each trial, then included all those EVs into one GLM. Then, with one model, you can get t or beta map for each trial.
+2.1 LSA model. For LSS, we need create one model for each trial, this might be time and space consuming to run. So, if you take a slow-event design, there is one easy way to go, you can create one EV for each trial, then included all those EVs into one GLM. Then, with one model, you can get t or beta map for each trial.
 
 
 Notes:
