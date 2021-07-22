@@ -2,6 +2,7 @@ We can conduct MVPA/RSA on many different types of data, roughly, TR based data 
 
 1. TR based data, we can just select the 3rd~4th TRs (if TR=2s) from the minimally preprocessed data which has been denoised (motion corrected, detrend, without or minimal spatial smoothing, 2mm kernel has been suggested by some people for a 3mm isotropic voxel, also dependent on the location of ROI) since the signal reaches its peak at 4~8s after the stimulus onset.
 
+
 2. Optimized TR based data, the preprocessed data from 1) could be further modelled with the motion parameters, then we select the TRs from the residual data time series.
 
 Note, if you want to use the TR based data, your design should not be so fast even if it is not a typical slow event design.
