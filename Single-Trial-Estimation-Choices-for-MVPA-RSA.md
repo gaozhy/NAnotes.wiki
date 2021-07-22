@@ -5,7 +5,7 @@ We can conduct MVPA/RSA on many diverse types of data, roughly, TR based data an
 
 2. Optimized TR based data, the preprocessed data from 1) could be further modelled with the motion parameters, then we select the TRs from the residual data time series.
 
-Note, if you want to use the TR based data, your design should not be so fast even if it is not a typical slow event design.
+Note, if you want to use the TR based data, your design should not be so fast if it is not a typical slow event design.
 
 ![](https://academic.oup.com/view-large/figure/117775280/bhx130f01.tif)
 
