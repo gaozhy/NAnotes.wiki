@@ -30,7 +30,8 @@ Short run/session is a better choice than longer run if you don't have other con
 
 with or without spatial smoothing, both are ok, I would like to do it if the ROI I am interested in have a relatively lower tSNR. But bear in mind, if the ROI is quite heterogenous, maybe no smoothing is safer.
 
-There are many more considerations about how trials were spaced, how to clean the brain data, how the data was modelled, and how to choose the method (MVPA/RSA), if you want to read more, the below papers are highly recommended.
+There are many more considerations about how trials were spaced, how to clean the brain data, how the data was modelled, and how to choose the method (MVPA/RSA), if you want to read more, the below papers are highly recommended. This is no one best approach, but if you understand your data and design deeper, you definitely could pick up the one suits to your aim.
+
 
 References
 
